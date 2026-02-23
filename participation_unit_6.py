@@ -2,12 +2,13 @@
 Textbook: Page 111, Section 6-8
 """
 
-Sophie ={
+Sophie: dict ={
     'Owner' : 'Nia',
     'Animal Type' : 'Cat',
 }
 
-Belle ={
+Belle: dict ={
     'Owner' : 'Alexis',
     'Animal Type' : 'Dog',
 }
+
