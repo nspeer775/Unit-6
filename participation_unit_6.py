@@ -21,3 +21,5 @@ Henry: dict ={
     'Owner' : 'Julie',
     'Animal Type' : 'Dog',
 }
+
+pets_list: list = [Sophie, Belle, Cookie, Henry]
