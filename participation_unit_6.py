@@ -16,3 +16,8 @@ Cookie: dict ={
     'Owner' : 'Shanece',
     'Animal Type' : 'Dog',
 }
+
+Henry: dict ={
+    'Owner' : 'Julie',
+    'Animal Type' : 'Dog',
+}
