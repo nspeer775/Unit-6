@@ -12,3 +12,7 @@ Belle: dict ={
     'Animal Type' : 'Dog',
 }
 
+Cookie: dict ={
+    'Owner' : 'Shanece',
+    'Animal Type' : 'Dog',
+}
